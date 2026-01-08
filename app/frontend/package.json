@@ -18,10 +18,10 @@
     "@fluentui/react-components": "^9.35.0",
     "@fluentui/react-icons": "^2.0.220",
     "@react-spring/web": "^9.7.3",
-    "dompurify": "^3.0.6",
+    "dompurify": "^3.2.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.16.0",
+    "react-router-dom": "^6.30.3",
     "ndjson-readablestream": "^1.0.7",
     "scheduler": "^0.20.2"
   },
@@ -29,9 +29,9 @@
     "@types/dompurify": "^3.0.3",
     "@types/react": "^18.2.28",
     "@types/react-dom": "^18.2.13",
-    "@vitejs/plugin-react": "^4.1.0",
+    "@vitejs/plugin-react": "^4.7.0",
     "prettier": "^3.0.3",
     "typescript": "^5.2.2",
-    "vite": "^4.4.11"
+    "vite": "^7.3.1"
   }
 }
